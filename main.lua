@@ -48,5 +48,11 @@ local function move_to(wanted_target)
     end
     return true
 end
+local args = {...}
+local wanted_target = {
+    tonumber(args[1]),
+    tonumber(args[2]),
+    tonumber(args[3])
+}
 
-move_to(...)
+move_to(wanted_target)

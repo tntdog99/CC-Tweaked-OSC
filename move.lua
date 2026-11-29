@@ -58,7 +58,6 @@ end
 
 
 function move.in_range(set_point, range, current)
-    set_point = math.abs(set_point)
     range = math.abs(range) / 2
     local lower_set = set_point - range
     local high_set = set_point + range
@@ -70,7 +69,6 @@ end
 
 
 function move.high_low(set_point, range, current)
-    set_point = math.abs(set_point)
     range = math.abs(range) / 2
     local lower_set = set_point - range
     local high_set = set_point + range
